@@ -1,0 +1,13 @@
+To translate hindi word or pdf file into Punjabi Language, we need the followings :-
+
+1. Python need to be installed. 
+
+2. Deep translator should also be installed. 
+
+3. Hindi Word or PDF document. 
+
+4. Python Script. 
+
+5. Create a separate folder and keep all the above 3 and 4 number document in it. 
+
+6. Run the python script directly from created folder. 
